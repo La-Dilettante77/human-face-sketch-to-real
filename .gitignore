@@ -9,3 +9,15 @@
 /Frontend/human_face_generator/lib/firebase_options.dart
 
 /Frontend/human_face_generator/firebase.json
+
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Large files
+datasets/
+Backend/checkpoints/
+*.pth

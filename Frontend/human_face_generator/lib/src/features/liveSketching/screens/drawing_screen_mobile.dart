@@ -50,12 +50,12 @@ class _Screen2State extends State<DrawingScreen> {
       Rect.fromPoints(const Offset(0.0, 0.0), const Offset(256, 256)),
     );
     Paint paint = Paint()
-      ..color = const ui.Color.fromARGB(255, 255, 255, 255)
+      ..color = const ui.Color.fromARGB(255, 0, 0, 0)
       ..strokeCap = StrokeCap.round
       ..strokeWidth = 2.0;
     final paint2 = Paint()
       ..style = PaintingStyle.fill
-      ..color = const ui.Color.fromARGB(255, 0, 0, 0);
+      ..color = const ui.Color.fromARGB(255, 255, 255, 255);
     canvas.drawRect(const Rect.fromLTWH(0, 0, 256, 256), paint2);
     for (int i = 0; i < points.length - 1; i++) {
       if (points[i] != null && points[i + 1] != null) {
